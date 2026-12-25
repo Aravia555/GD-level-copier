@@ -1,1 +1,1 @@
-# GD-level-copier
+The app is capable of: 1) Displaying the password in GD levels. This way, you’ll be able to find out the password and copy the required level. 2) What about non‑copyable levels? You can do that too, but in the .gdlvl format. After you’ve obtained the level file, import it via the official Geometry Dash level importer. Happy using! Updates will be released, but not regularly!
